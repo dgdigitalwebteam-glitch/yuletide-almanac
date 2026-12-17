@@ -1,0 +1,8 @@
+{
+  "name": "The Yuletide Almanac",
+  "description": "An independent Christmas editorial publication offering timeless decorating guides, thoughtful gift curation, seasonal recipes, and holiday planning for worldwide English-speaking households.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Disallow non-public search query parameters if indexed
+Disallow: /*?q=*
+
+Sitemap: https://yuletidealmanac.com/sitemap.xml
